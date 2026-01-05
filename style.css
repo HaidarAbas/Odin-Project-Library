@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wrapper {
+    display: flex;
+}
+
+main {
+    margin-left: auto;
+    margin-right: auto;
+
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+table {
+    border-collapse: collapse;
+    border: 2px solid black;
+    margin-left: auto;
+    height: fit-content;
+}
+
+td, th {
+    border: 1px solid black;
+    padding: 12px;
+}
+
+td > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    p {
+        width: 35px;
+    }
+}
+
+tbody tr {
+    :nth-child(3), :nth-child(4) {
+        text-align: center;
+    }
+}
+
+tbody tr:nth-of-type(odd) {
+    background-color: #ececec;
+}
+
+caption {
+    text-align: left;
+    font-size: 18px;
+}
+
+#btn_new_book {
+    height: 28px;
+    width: 80px;
+    min-width: 40px;
+    margin-top: 24px;
+    overflow: hidden;
+    display: block;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    margin-right: auto;
+}
+
+.form-container {
+    margin-top: 24px;
+    height: fit-content;
+    width: 250px;
+    overflow: hidden;
+    padding: 10px;
+    border: 1px solid #ececec;
+    border-radius: 10px;
+    visibility: hidden;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+input {
+    margin-bottom: 8px;
+    padding: 2px;
+}
+
+#readIn {
+    align-self: flex-start;
+}
+
+#btn_submit_book {
+    height: 25px;
+    width: 80px;
+}
+
+.btn-remove {
+    height: 24px;
+    width: 24px;
+    background-image: url(./images/delete-forever-outline.svg);
+    background-color: transparent;
+    border: none;
+}
+
+.btn-change-read {
+    height: 24px;
+    width: 24px;
+    background-image: url(./images/swap-vertical-bold-outline.svg);
+    background-color: transparent;
+    border: none;
+    margin-right: 2px;
+    vertical-align: middle;
+}
+
+.btn-remove:active {
+    background-image: url(./images/delete-forever.svg);
+}
+
+.btn-change-read:active {
+    background-image: url(./images/swap-vertical-bold.svg);
+}
