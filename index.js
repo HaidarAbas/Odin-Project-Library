@@ -39,8 +39,8 @@ class Book {
 
 class DisplayController {
 
-    constructor(document) {
-        this.document = document;
+    constructor() {
+        
     }
 
     buildRow(book, library) {
@@ -100,6 +100,26 @@ class DisplayController {
             }
         });
 
+        btnNewBook.addEventListener("click", (e) => {
+            const titleIn = document.getElementById("titleIn");
+            const authorIn = document.getElementById("authorIn");
+            const pagesIn = document.getElementById("pagesIn");
+
+            if (titleIn.validity.valueMissing) {
+                titleIn.setCustomValidity("Please provide a title");
+            }
+
+            if (authorIn.validity.valueMissing) {
+                titleIn.setCustomValidity("Please provide an author");
+            }
+
+            if (pagesIn.validity.valueMissing) {
+                titleIn.setCustomValidity("Please provide the number of pages");
+            }
+
+            log(titleIn.validity.valueMissing);
+        });
+
         formNewBook.addEventListener("submit", (e) => {
             let formBookData = new FormData(formNewBook);
             const title = formBookData.get("titleIn");
@@ -146,6 +166,6 @@ const bloodMeridian = new Book("Blood Meridian", "Cormac McCarthy", 368, false);
 
 myLibrary.addBookToLibrary(violla, redMist, book4, bloodMeridian);
 
-let displayController = new DisplayController(document);
+let displayController = new DisplayController();
 displayController.buildTable(myLibrary);
 displayController.initalizeForm();

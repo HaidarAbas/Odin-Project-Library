@@ -83,6 +83,12 @@ form {
     gap: 2px;
 }
 
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
 input {
     margin-bottom: 8px;
     padding: 2px;
